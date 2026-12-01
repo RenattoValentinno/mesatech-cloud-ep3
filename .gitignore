@@ -1,0 +1,9 @@
+.env
+*.pem
+*.log
+*.jsonl
+target/
+build/
+.idea/
+*.iml
+node_modules/

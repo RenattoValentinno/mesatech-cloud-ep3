@@ -1,0 +1,7 @@
+{
+  "eventId": "evt-sol-est-inv-001",
+  "solicitudId": 101,
+  "estadoAnterior": "EN_PROCESO",
+  "estadoNuevo": "CANCELADA_POR_MAGIA",
+  "occurredAt": "2026-12-01T15:01:00Z"
+}

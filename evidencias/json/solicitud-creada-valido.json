@@ -1,0 +1,8 @@
+{
+  "eventId": "evt-sol-crea-001",
+  "solicitudId": 101,
+  "titulo": "Caída de correo corporativo",
+  "categoriaId": 1,
+  "prioridad": "ALTA",
+  "occurredAt": "2026-12-01T14:30:00Z"
+}
