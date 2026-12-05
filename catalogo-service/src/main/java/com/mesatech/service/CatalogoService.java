@@ -50,7 +50,7 @@ public class CatalogoService {
                 .nombre(guardada.getNombre())
                 .descripcion(guardada.getDescripcion())
                 .activa(guardada.getActiva())
-                .timestamp(guardada.getFechaCreacion())
+                .timestamp(Instant.now().toString())
                 .build();
 
         rabbitTemplate.convertAndSend(

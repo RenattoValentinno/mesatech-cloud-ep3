@@ -12,5 +12,5 @@ public class CategoriaRabbitDTO {
     private String nombre;
     private String descripcion;
     private Boolean activa;
-    private Instant timestamp;
+    private String timestamp;
 }
